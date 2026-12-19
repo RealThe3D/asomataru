@@ -5,5 +5,7 @@ export interface IMemes {
 		permalink: string;
 		created: number;
 		author: string;
+		ups: number;
+		downs: number;
 	};
 }
