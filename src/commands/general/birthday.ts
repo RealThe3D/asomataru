@@ -15,7 +15,7 @@ export const command: Command = {
 			.setImage(
 				"https://images-ext-1.discordapp.net/external/npery_fDaGYOmpoQu2_d0k7jzWlCoPi28wfZGm3ENqA/https/cdn.discordapp.com/avatars/564755874736898048/f35cdfa0b8ba588d179678b83d44c555.png?format=webp&quality=lossless&width=160&height=160",
 			)
-			.setFooter({ text: "July 29th, 2024" })
+			.setFooter({ text: "July 29th, 2027" })
 			.setColor(Colors.LuminousVividPink);
 
 		await interaction.reply({ embeds: [embed] });

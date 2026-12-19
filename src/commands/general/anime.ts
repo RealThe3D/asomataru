@@ -57,7 +57,7 @@ export const command: Command = {
 			componentType: ComponentType.Button,
 		});
 		let pageNum = 0;
-		let anime = interaction.options.getString("title") as string;
+		let anime = interaction.options.getString("title", true);
 		anime = anime.replaceAll(/ /g, "%20");
 		const { data } = await axios.get(
 			`https://kitsu.io/api/edge/anime?filter[text]=${anime}`,
