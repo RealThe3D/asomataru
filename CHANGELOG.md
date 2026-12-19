@@ -4,6 +4,15 @@
 
 ## Asomataru v3.0
 
+## v3.1.5
+
+Small Docker update for Asomataru!
+
+- **Docker Compose & Redis:** Added a `docker-compose.yml` setup with a Redis service and an `.env.example` template to make open-source setup easier.
+- **Improved Dockerfile & Ignore Rules:** Switched the base image to `denoland/deno:alpine-2.9.9`, used `deno install --frozen` with `deno.lock` to reduce image size.
+
+- December 19, 2026
+
 ## v3.1.4
 
 Small Holiday Update for Asomataru!
