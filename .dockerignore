@@ -1,9 +1,8 @@
 node_modules/
 .git/
 .vscode/
-.claude/
 .env
-*.log
-coverage/
-dist/
-build/
+tests/
+*.test.ts
+Dockerfile
+docker-compose.yml
