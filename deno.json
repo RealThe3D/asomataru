@@ -1,18 +1,8 @@
 {
-	"tasks": {
-		"start": "NODE_ENV=production deno run -A src/index.ts",
-		"dev": "deno run --watch -A --env-file src/index.ts",
-		"lint": "biome lint --write"
-	},
 	"imports": {
 		"@/": "./src/",
 		"@std/dotenv": "jsr:@std/dotenv@^0.225.5",
-		"axios": "npm:axios",
-		"discord.js": "npm:discord.js",
-		"date-fns": "npm:date-fns",
-		"delay": "jsr:@std/async/delay",
-		"drizzle-kit": "npm:drizzle-kit",
-		"drizzle-orm": "npm:drizzle-orm"
+		"delay": "jsr:@std/async/delay"
 	},
 	"nodeModulesDir": "auto"
 }

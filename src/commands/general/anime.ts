@@ -1,4 +1,4 @@
-import { format } from "npm:date-fns";
+import { format } from "date-fns";
 import axios from "axios";
 import { delay } from "delay";
 import {
