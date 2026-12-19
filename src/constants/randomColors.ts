@@ -7,4 +7,5 @@ function selectRandomColor(): ColorResolvable {
 	// @ts-expect-error The string works properly
 	return Colors[randomColorName];
 }
+
 export { selectRandomColor };
