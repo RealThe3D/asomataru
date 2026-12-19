@@ -2,7 +2,7 @@ import axios from "axios";
 import { Colors, EmbedBuilder, SlashCommandBuilder } from "discord.js";
 import { eq } from "drizzle-orm";
 import { getOrFetchCached } from "@/core/redis.ts";
-import { celsiusToFahrenheit } from "@/constants/math/temp_conversion.ts";
+import { celsiusToFahrenheit } from "@/constants/math/tempConversion.ts";
 import { db, users } from "@/db/index.ts";
 import {
 	type CurrentWeather,

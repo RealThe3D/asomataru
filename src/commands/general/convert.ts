@@ -2,7 +2,7 @@ import { bold, SlashCommandBuilder } from "discord.js";
 import {
 	celsiusToFahrenheit,
 	fahrenheitToCelsius,
-} from "@/constants/math/temp_conversion.ts";
+} from "@/constants/math/tempConversion.ts";
 import type { Command } from "@/interfaces/Command.ts";
 
 // TODO: Make this a subgroup command

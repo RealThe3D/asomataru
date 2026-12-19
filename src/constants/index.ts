@@ -3,5 +3,5 @@ export { randomItemInArray } from "./math/randomItemInArray.ts";
 export {
 	celsiusToFahrenheit,
 	fahrenheitToCelsius,
-} from "./math/temp_conversion.ts";
+} from "@/constants/math/tempConversion.ts";
 export { selectRandomColor } from "./randomColors.ts";
