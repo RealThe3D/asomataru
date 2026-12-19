@@ -5,6 +5,7 @@ import {
 	Events,
 	MessageFlags,
 } from "discord.js";
+import { ensureUser } from "@/db/index.ts";
 import type { Event } from "@/interfaces/Event.ts";
 import config from "../../config.json" with { type: "json" };
 
@@ -62,6 +63,8 @@ export const event: Event = {
 				timestamps?.set(interaction.user.id, now);
 			}
 			try {
+				await ensureUser(interaction.user.id);
+
 				await command.execute(client, interaction);
 			} catch (e) {
 				console.error(e);

@@ -1,5 +1,5 @@
 {
-  "id": "6324b006-9327-40e7-b7c2-8a25aca373b2",
+  "id": "cc02084f-2ed8-4513-9b09-c77d99e639aa",
   "prevId": "00000000-0000-0000-0000-000000000000",
   "version": "7",
   "dialect": "postgresql",
@@ -13,6 +13,12 @@
           "type": "text",
           "primaryKey": true,
           "notNull": true
+        },
+        "name": {
+          "name": "name",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
         }
       },
       "indexes": {},
@@ -51,7 +57,15 @@
           "name": "coins",
           "type": "integer",
           "primaryKey": false,
-          "notNull": false
+          "notNull": true,
+          "default": 0
+        },
+        "temperatureUnit": {
+          "name": "temperatureUnit",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'celsius'"
         }
       },
       "indexes": {},

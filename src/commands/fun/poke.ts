@@ -1,7 +1,7 @@
 import axios from "axios";
 import { EmbedBuilder, SlashCommandBuilder } from "discord.js";
 import { eq } from "drizzle-orm";
-import { db, increment, users as usersTable } from "@/db/index.ts";
+import { db, ensureUser, increment, users as usersTable } from "@/db/index.ts";
 import type { Command } from "@/interfaces/Command.ts";
 
 export const command: Command = {
@@ -29,6 +29,8 @@ export const command: Command = {
 		if (user.id === interaction.user.id) {
 			embed.setTitle("They... poked themselves?");
 		} else {
+			await ensureUser(user.id);
+
 			embed.setTitle(`${interaction.user.username} poked ${user.username}...`);
 
 			const userData = await db

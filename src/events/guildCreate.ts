@@ -10,6 +10,7 @@ export const event: Event = {
 
 		await db.insert(guildsTable).values({
 			id: guild.id,
+			name: guild.name,
 		});
 	},
 };
