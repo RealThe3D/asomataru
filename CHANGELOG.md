@@ -25,7 +25,7 @@ Small Holiday Update for Asomataru!
 - **Improved Help Command & Meme Usage:** Refined how commands are handled and formatted in `/help`, and corrected the usage format displayed for `/meme`.
 - **Higher Banner Resolution:** Increased the resolution of displayed banners in `/banner` to appear better.
 - **Improved Environment Compatibility:** Reorganized Asomataru to support additional JavaScript runtimes alongside Deno better. The open-source version should be easier to set up now.
-- **Bug Fixes** Updated the underlying database structure to ensure user records exist before certain commands are used.
+- **Bug Fixes:** Updated the underlying database structure to ensure user records exist before certain commands are used.
 
 - December 19, 2026
 
