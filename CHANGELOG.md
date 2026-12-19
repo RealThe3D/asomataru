@@ -4,6 +4,22 @@
 
 ## Asomataru v3.0
 
+## v3.1.4
+
+Small Holiday Update for Asomataru!
+
+- **New Coinflip Command:** Added a `/coinflip` command that produces a random heads-or-tails outcome.
+- **New Weather Command:** Added a `/weather` command for retrieving current weather conditions for a given city/location.
+- **New Configuration Command:** Added a `/config` command allowing you to personalize Asomataru, currently launching with a switch between Celsius and Fahrenheit.
+- **Server Color Roles:** Added support for selectable color roles within servers (admin-only).
+- **Animal Images Subcommand:** Added a new subcommand in `/image` for fetching animal images. The separate commands will be removed in the future.
+- **Improved Help Command & Meme Usage:** Refined how commands are handled and formatted in `/help`, and corrected the usage format displayed for `/meme`.
+- **Higher Banner Resolution:** Increased the resolution of displayed banners in `/banner` to appear better.
+- **Improved Environment Compatibility:** Reorganized Asomataru to support additional JavaScript runtimes alongside Deno better. The open-source version should be easier to set up now.
+- **Bug Fixes** Updated the underlying database structure to ensure user records exist before certain commands are used.
+
+- December 19, 2026
+
 ## v3.1.3
 
 - Fixed a logic error in the `rps` command. A description was also added to make the command more clear.
