@@ -1,5 +1,5 @@
 import type { Events } from 'discord.js';
-import type Asomataru from '@/structures/client.ts';
+import type Asomataru from '@/core/client.ts';
 
 export interface Event {
 	type: Events;

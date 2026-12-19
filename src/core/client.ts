@@ -6,6 +6,7 @@ import {
 	type Snowflake,
 } from "discord.js";
 import type { Command } from "@/interfaces/Command.ts";
+import { initRedis } from "@/core/redis.ts";
 import "@std/dotenv/load";
 
 class Asomataru extends Client {
@@ -16,6 +17,8 @@ class Asomataru extends Client {
 		super({ intents });
 	}
 	async init() {
+		initRedis();
+
 		/* Events */
 		const eventFiles = fs
 			.readdirSync("src/events")

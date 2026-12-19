@@ -5,7 +5,7 @@ import type {
 	SlashCommandOptionsOnlyBuilder,
 	SlashCommandSubcommandsOnlyBuilder,
 } from "discord.js";
-import type Asomataru from "@/structures/client.ts";
+import type Asomataru from "@/core/client.ts";
 
 export interface Command {
 	name: string;

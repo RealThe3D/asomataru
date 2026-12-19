@@ -11,7 +11,7 @@ export const command: Command = {
 		.setDescription("Displays Asomataru's stats."),
 	execute: async (client, interaction) => {
 		const guildCount = (await client.guilds.fetch()).size;
-		const memberCount = await client.guilds.cache.reduce(
+		const memberCount = client.guilds.cache.reduce(
 			(acc, guild) => acc + guild.memberCount,
 			0,
 		);
