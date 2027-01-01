@@ -1,4 +1,4 @@
-import { SlashCommandBuilder, time } from "discord.js";
+import { Colors, EmbedBuilder, SlashCommandBuilder, time } from "discord.js";
 import type { Command } from "@/interfaces/Command.ts";
 
 export const command: Command = {
@@ -10,6 +10,15 @@ export const command: Command = {
 		.setName("time")
 		.setDescription("Shows what time it is"),
 	execute: async (_, interaction) => {
-		await interaction.reply(`It is currently ${time()}`);
+		const now = new Date();
+
+		const embed = new EmbedBuilder()
+			.setColor(Colors.Blurple)
+			.setTitle("🕒 Current Time")
+			.setDescription(`It is currently ${time(now)}`)
+			.setFooter({ text: `Requested by ${interaction.user.username}` })
+			.setTimestamp(now);
+
+		await interaction.reply({ embeds: [embed] });
 	},
 };
